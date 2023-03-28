@@ -98,13 +98,13 @@ while($stillRunning > 0);
 echo PHP_EOL;
 ```
 
+***
+
 The Fetch API
 -------------
 
 This library was created to provide a solid foundation for [PHP.Gt/Fetch], which is a more featured library that is implemented to be compatible with web standards. Behind the scenes, Fetch uses this Curl library to manage the HTTP transport, but has a Promise-based interface that is familiar with web developers outside of the PHP community.
 
 For more information, see https://www.php.gt/fetch.
-
-***
 
 [PHP.Gt/Fetch]: https://www.php.gt/fetch
