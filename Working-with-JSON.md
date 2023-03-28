@@ -15,3 +15,9 @@ echo PHP_EOL;
 echo "The fact's length is " . $json->getInt("length") . " characters.";
 echo PHP_EOL;
 ```
+
+To learn more about the different ways you can work with JSON, take a look at https://www.php.gt/json.
+
+***
+
+Next up, learn how to execute [[multiple concurrent curl requests]].
