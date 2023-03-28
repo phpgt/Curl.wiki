@@ -36,3 +36,7 @@ This library was first conceived when work started on [PHP.Gt/Fetch](https://www
 Fetch is an asynchronous HTTP client, and it made perfect sense to utilise the bulletproof CurlMulti capabilities of libcurl, but using native PHP functions was difficult to unit test.
 
 In conclusion, feel free to use this library for your project's HTTP requests, but the intention behind the project is simply to act as the internal data transfer tool within Fetch.
+
+***
+
+If you would like to learn more about this library, continue to [[Basic Curl usage]].
