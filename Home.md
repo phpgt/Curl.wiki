@@ -26,8 +26,8 @@ echo "The fact's length is {$json->getInt("length")} characters.";
 echo PHP_EOL;
 ```
 
-Web standards HTTP client
-=========================
+HTTP clients and Web Standards
+==============================
 
 This library was first conceived when work started on [PHP.Gt/Fetch](https://www.php.gt/fetch), a PHP implementation of the [Fetch web standard](https://fetch.spec.whatwg.org/#fetch-method).
 
