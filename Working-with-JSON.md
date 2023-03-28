@@ -20,4 +20,4 @@ To learn more about the different ways you can work with JSON, take a look at ht
 
 ***
 
-Next up, learn how to execute [[multiple concurrent curl requests]].
+Next up, learn how to execute multiple [[concurrent curl requests]].
