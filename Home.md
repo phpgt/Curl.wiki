@@ -26,6 +26,8 @@ echo "The fact's length is {$json->getInt("length")} characters.";
 echo PHP_EOL;
 ```
 
+Read more about the JSON library used at https://www.php.gt/json.
+
 HTTP clients and Web Standards
 ==============================
 
