@@ -35,3 +35,7 @@ echo $curl->output();
 // Remove the temporary file before finishing
 unlink($tmpFile);
 ```
+
+***
+
+In the next section we will learn about [[working with JSON]].
