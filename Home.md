@@ -14,7 +14,7 @@ This library manages the incoming data buffer for you, normalising the method of
 + `output():string` - returns the response body as a string.
 + `outputJson():JsonObject` - returns the response body as a pre-parsed JsonObject
 
-A `JsonObject` provides type safe getter functions on the response, such as `getString()`, `getBool()`, etc. which is useful when working with well-formed JSON data.
+A [`JsonObject`](https://www.php.gt/json) provides type safe getter functions on the response, such as `getString()`, `getBool()`, etc. which is useful when working with well-formed JSON data.
 
 ```php
 $curl = new Curl("https://catfact.ninja/fact");
