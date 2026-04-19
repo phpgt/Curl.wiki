@@ -5,7 +5,7 @@ Where `Curl::output()` returns a `string` representation of the HTTP response bo
 Here's an example that makes a request to the https://catfact.ninja/ API, then echoes the data and it receives as a `string` and an `int`:
 
 ```php
-use Gt\Curl\Curl;
+use GT\Curl\Curl;
 
 $curl = new Curl("https://catfact.ninja/fact");
 $curl->exec();

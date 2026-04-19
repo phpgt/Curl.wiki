@@ -9,8 +9,8 @@ The `CurlMulti::exec()` function returns the number of requests still active, so
 Here's an example that makes three individual requests, executes them concurrently within a `CurlMulti` object, waits for them all to complete, then outputs all the responses:
 
 ```php
-use Gt\Curl\Curl;
-use Gt\Curl\CurlMulti;
+use GT\Curl\Curl;
+use GT\Curl\CurlMulti;
 
 $curlCat = new Curl("https://catfact.ninja/fact");
 $curlIp = new Curl("https://api.ipify.org/?format=json");
@@ -62,8 +62,8 @@ Here's an example that uses the same three APIs, but this time echoes the respon
 
 ```php
 
-use Gt\Curl\Curl;
-use Gt\Curl\CurlMulti;
+use GT\Curl\Curl;
+use GT\Curl\CurlMulti;
 
 $urlArray = [
 	"https://catfact.ninja/fact",

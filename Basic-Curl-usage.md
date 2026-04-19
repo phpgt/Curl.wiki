@@ -1,7 +1,7 @@
 The simplest possible usage of this library is to perform an HTTP GET request and display the response body:
 
 ```php
-use Gt\Curl\Curl;
+use GT\Curl\Curl;
 
 $curl = new Curl("https://ipapi.co/country_name");
 $curl->exec();
@@ -12,8 +12,8 @@ echo $curl->output(), PHP_EOL;
 Here's an example of how to upload a file by first downloading an image from a random cat image generator, then uploading it and sending to Postman's echo server:
 
 ```php
-use Gt\Curl\Curl;
-use Gt\Curl\UploadFile;
+use GT\Curl\Curl;
+use GT\Curl\UploadFile;
 
 require(__DIR__ . "/../vendor/autoload.php");
 
